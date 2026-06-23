@@ -1,50 +1,111 @@
-# Welcome to your Expo app 👋
+# E-Book Store Mobile App
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A React Native mobile application built with Expo, converted from the original React.js E-Book Store assignment.
 
-## Get started
+## Features
 
-1. Install dependencies
+* Browse E-Books
+* Search Books by Title
+* View Book Details
+* Continue Reading Functionality
+* Chapter Navigation
+* Font Size Adjustment
+* Responsive UI for Different Screen Sizes
+* Clean and User-Friendly Interface
 
-   ```bash
-   npm install
-   ```
+## Tech Stack
 
-2. Start the app
+* React Native
+* Expo
+* React Navigation
+* JavaScript (ES6+)
+* React Hooks
 
-   ```bash
-   npx expo start
-   ```
+## Project Structure
 
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
+```
+EbookStoreRN/
+├── assets/
+├── components/
+│   ├── BookCard.jsx
+│   ├── Header.jsx
+│   └── SearchBar.jsx
+├── screens/
+│   ├── HomeScreen.jsx
+│   ├── BookDetailsScreen.jsx
+│   └── BookReaderScreen.jsx
+├── data/
+│   └── books.js
+├── App.js
+└── package.json
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## Installation
 
-## Learn more
+Clone the repository:
 
-To learn more about developing your project with Expo, look at the following resources:
+```bash
+git clone https://github.com/MantashaFatima/E-Book-Store-App.git
+```
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+Navigate to the project folder:
 
-## Join the community
+```bash
+cd EbookStoreRN
+```
 
-Join our community of developers creating universal apps.
+Install dependencies:
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+```bash
+npm install
+```
+
+Run the application:
+
+```bash
+npx expo start
+```
+
+## Build APK
+
+### Preview APK
+
+```bash
+eas build --platform android --profile preview
+```
+
+### Production Build
+
+```bash
+eas build --platform android --profile production
+```
+
+## Screens
+
+### Home Screen
+
+* Displays all available books
+* Search functionality
+
+### Book Details Screen
+
+* Book information
+* Continue Reading button
+
+### Book Reader Screen
+
+* Read chapters
+* Change font size
+* Navigate between chapters
+
+## GitHub Repository
+
+https://github.com/MantashaFatima/E-Book-Store-App
+
+## Author
+
+**Mantasha Fatima**
+
+Software Developer
+
+React.js | React Native | Next.js | TypeScript | Expo | .NET
